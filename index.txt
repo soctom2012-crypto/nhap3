@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Savior - Chống Lãng Phí Thực Phẩm</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/leaf.png">
+</head>
+<body>
+    <!-- ========== HEADER ========== -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <div class="logo">
+                        <i class="fas fa-recycle"></i>
+                        <span class="logo-text">FOOD<span class="logo-highlight">SAVIOR</span></span>
+                    </div>
+                </div>
+                
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="#home" class="nav-link active"><i class="fas fa-home"></i> Trang Chủ</a></li>
+                        <li class="nav-item"><a href="#problem" class="nav-link"><i class="fas fa-chart-line"></i> Thực Trạng</a></li>
+                        <li class="nav-item"><a href="#impact" class="nav-link"><i class="fas fa-globe-asia"></i> Tác Động</a></li>
+                        <li class="nav-item"><a href="#solutions" class="nav-link"><i class="fas fa-lightbulb"></i> Giải Pháp</a></li>
+                        <li class="nav-item"><a href="#resources" class="nav-link"><i class="fas fa-tools"></i> Công Cụ</a></li>
+                        <li class="nav-item"><a href="#contact" class="nav-link"><i class="fas fa-handshake"></i> Hành Động</a></li>
+                    </ul>
+                </div>
+                
+                <div class="nav-actions">
+                    <a href="#actions" class="btn btn-action">
+                        <i class="fas fa-seedling"></i> Bắt Đầu Ngay
+                    </a>
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">Mỗi Miếng Ăn Được Trân Quý</span>
+                        <span class="title-line highlight">Trái Đất Thêm Xanh</span>
+                    </h1>
+                    
+                    <p class="hero-description">
+                        Lãng phí thực phẩm đang trở thành vấn đề nghiêm trọng tại các gia đình và trường học, 
+                        gây ảnh hưởng nặng nề đến môi trường và kinh tế. 
+                        <strong>Mỗi năm, Việt Nam lãng phí 8.8 tỷ USD từ thực phẩm bị bỏ đi.</strong>
+                    </p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="30">0</div>
+                            <div class="stat-label">% thức ăn bỏ thừa trong trường học</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="2.5">0</div>
+                            <div class="stat-label">kg thức ăn lãng phí/gia đình/tuần</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="28">0</div>
+                            <div class="stat-label">lần khí methane mạnh hơn CO₂</div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-actions">
+                        <a href="#problem" class="btn btn-primary btn-large">
+                            <i class="fas fa-exclamation-triangle"></i> Tìm Hiểu Vấn Đề
+                        </a>
+                        <a href="#solutions" class="btn btn-secondary btn-large">
+                            <i class="fas fa-play-circle"></i> Xem Giải Pháp
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="visual-container">
+                        <img src="https://images.unsplash.com/photo-1579113800032-c38bd7635818?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Lãng phí thực phẩm" class="hero-image">
+                        <div class="visual-badge">
+                            <i class="fas fa-hand-holding-heart"></i>
+                            <span>Hãy hành động hôm nay!</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROBLEM SECTION ========== -->
+    <section id="problem" class="section problem-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Thực Trạng Đáng Báo Động</h2>
+                <p class="section-subtitle">Lãng phí thực phẩm đang diễn ra hàng ngày tại mọi gia đình và trường học</p>
+            </div>
+            
+            <div class="problem-grid">
+                <!-- Card 1: Family Waste -->
+                <div class="problem-card">
+                    <div class="card-icon family-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="card-title">Trong Gia Đình</h3>
+                    <div class="card-content">
+                        <ul class="problem-list">
+                            <li><i class="fas fa-times-circle"></i> Mua sắm không kế hoạch</li>
+                            <li><i class="fas fa-times-circle"></i> Bảo quản không đúng cách</li>
+                            <li><i class="fas fa-times-circle"></i> Nấu quá nhiều thức ăn</li>
+                            <li><i class="fas fa-times-circle"></i> Không tận dụng thức ăn thừa</li>
+                        </ul>
+                        <div class="problem-stat">
+                            <div class="stat-value">2-3 kg</div>
+                            <div class="stat-desc">thức ăn lãng phí mỗi tuần</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 2: School Waste -->
+                <div class="problem-card">
+                    <div class="card-icon school-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h3 class="card-title">Trong Trường Học</h3>
+                    <div class="card-content">
+                        <ul class="problem-list">
+                            <li><i class="fas fa-times-circle"></i> Khẩu phần không phù hợp</li>
+                            <li><i class="fas fa-times-circle"></i> Thiếu giáo dục ý thức</li>
+                            <li><i class="fas fa-times-circle"></i> Không lựa chọn món ăn</li>
+                            <li><i class="fas fa-times-circle"></i> Thức ăn không hợp khẩu vị</li>
+                        </ul>
+                        <div class="problem-stat">
+                            <div class="stat-value">20-30%</div>
+                            <div class="stat-desc">thức ăn bị bỏ thừa mỗi bữa</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 3: Double Impact -->
+                <div class="problem-card impact-card">
+                    <div class="card-icon impact-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3 class="card-title">Tác Động Kép</h3>
+                    <div class="impact-content">
+                        <div class="impact-side environmental">
+                            <h4><i class="fas fa-tree"></i> Môi Trường</h4>
+                            <ul>
+                                <li>Phát thải khí nhà kính</li>
+                                <li>Lãng phí tài nguyên nước</li>
+                                <li>Ô nhiễm đất và nước</li>
+                            </ul>
+                        </div>
+                        <div class="impact-side economic">
+                            <h4><i class="fas fa-chart-line"></i> Kinh Tế</h4>
+                            <ul>
+                                <li>Thiệt hại hàng tỷ USD</li>
+                                <li>Tăng chi phí xử lý rác</li>
+                                <li>Giá thực phẩm tăng cao</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SOLUTIONS SECTION ========== -->
+    <section id="solutions" class="section solutions-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Giải Pháp Thiết Thực</h2>
+                <p class="section-subtitle">Hành động nhỏ - Thay đổi lớn cho gia đình và trường học</p>
+            </div>
+            
+            <div class="solutions-tabs">
+                <div class="tab-header">
+                    <button class="tab-btn active" data-tab="family">
+                        <i class="fas fa-users"></i> Cho Gia Đình
+                    </button>
+                    <button class="tab-btn" data-tab="school">
+                        <i class="fas fa-graduation-cap"></i> Cho Trường Học
+                    </button>
+                    <button class="tab-btn" data-tab="community">
+                        <i class="fas fa-hands-helping"></i> Cho Cộng Đồng
+                    </button>
+                </div>
+                
+                <div class="tab-content">
+                    <!-- Family Solutions -->
+                    <div class="tab-pane active" id="family-tab">
+                        <div class="solutions-grid">
+                            <div class="solution-card">
+                                <div class="solution-icon">
+                                    <i class="fas fa-clipboard-list"></i>
+                                </div>
+                                <h3>Lập Kế Hoạch Mua Sắm</h3>
+                                <p>Tạo danh sách thực phẩm cần mua, kiểm tra tủ lạnh trước khi đi chợ</p>
+                                <a href="#" class="solution-link">Xem hướng dẫn <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="solution-card">
+                                <div class="solution-icon">
+                                    <i class="fas fa-box-open"></i>
+                                </div>
+                                <h3>Bảo Quản Thông Minh</h3>
+                                <p>Sử dụng hộp kín, sắp xếp tủ lạnh khoa học, áp dụng nguyên tắc FIFO</p>
+                                <a href="#" class="solution-link">Mẹo bảo quản <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="solution-card">
+                                <div class="solution-icon">
+                                    <i class="fas fa-utensils"></i>
+                                </div>
+                                <h3>Nấu Ăn Vừa Đủ</h3>
+                                <p>Tính toán khẩu phần, sử dụng công cụ đo lường, nấu theo nhu cầu</p>
+                                <a href="#" class="solution-link">Công cụ tính toán <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="solution-card">
+                                <div class="solution-icon">
+                                    <i class="fas fa-recycle"></i>
+                                </div>
+                                <h3>Tái Chế Sáng Tạo</h3>
+                                <p>Biến thức ăn thừa thành món mới, ủ phân compost từ rác hữu cơ</p>
+                                <a href="#" class="solution-link">Công thức sáng tạo <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- School Solutions -->
+                    <div class="tab-pane" id="school-tab">
+                        <div class="solutions-grid">
+                            <div class="solution-card">
+                                <div class="solution-icon">
+                                    <i class="fas fa-apple-alt"></i>
+                                </div>
+                                <h3>Khẩu Phần Linh Hoạt</h3>
+                                <p>Cho học sinh lựa chọn lượng thức ăn, điều chỉnh theo độ tuổi</p>
+                                <a href="#" class="solution-link">Biểu mẫu khẩu phần <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="solution-card">
+                                <div class="solution-icon">
+                                    <i class="fas fa-book-open"></i>
+                                </div>
+                                <h3>Giáo Dục Ý Thức</h3>
+                                <p>Tích hợp bài học chống lãng phí vào chương trình giảng dạy</p>
+                                <a href="#" class="solution-link">Tài liệu giảng dạy <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="solution-card">
+                                <div class="solution-icon">
+                                    <i class="fas fa-trophy"></i>
+                                </div>
+                                <h3>Thi Đua Lớp Học</h3>
+                                <p>Tổ chức thi "Lớp học không lãng phí", trao giải cho tập thể</p>
+                                <a href="#" class="solution-link">Kế hoạch thi đua <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="solution-card">
+                                <div class="solution-icon">
+                                    <i class="fas fa-warehouse"></i>
+                                </div>
+                                <h3>Ngân Hàng Thực Phẩm</h3>
+                                <p>Thu gom thực phẩm dư thừa an toàn để chia sẻ cho cộng đồng</p>
+                                <a href="#" class="solution-link">Hướng dẫn thành lập <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Community Solutions -->
+                    <div class="tab-pane" id="community-tab">
+                        <div class="solutions-grid">
+                            <div class="solution-card">
+                                <div class="solution-icon">
+                                    <i class="fas fa-share-alt"></i>
+                                </div>
+                                <h3>Chia Sẻ Thực Phẩm</h3>
+                                <p>Ứng dụng kết nối người có thực phẩm dư với người cần</p>
+                                <a href="#" class="solution-link">Tham gia ngay <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="solution-card">
+                                <div class="solution-icon">
+                                    <i class="fas fa-store"></i>
+                                </div>
+                                <h3>Siêu Thị Giảm Giá</h3>
+                                <p>Khuyến khích siêu thị giảm giá thực phẩm gần hết hạn</p>
+                                <a href="#" class="solution-link">Danh sách siêu thị <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="solution-card">
+                                <div class="solution-icon">
+                                    <i class="fas fa-hands"></i>
+                                </div>
+                                <h3>Tình Nguyện Thu Gom</h3>
+                                <p>Nhóm tình nguyện thu gom thực phẩm từ chợ, nhà hàng</p>
+                                <a href="#" class="solution-link">Đăng ký tình nguyện <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="solution-card">
+                                <div class="solution-icon">
+                                    <i class="fas fa-chart-bar"></i>
+                                </div>
+                                <h3>Báo Cáo Cộng Đồng</h3>
+                                <p>Hệ thống theo dõi và báo cáo lãng phí thực phẩm địa phương</p>
+                                <a href="#" class="solution-link">Xem báo cáo <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== RESOURCES SECTION ========== -->
+    <section id="resources" class="section resources-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Công Cụ & Tài Nguyên Miễn Phí</h2>
+                <p class="section-subtitle">Tải về và sử dụng ngay cho gia đình và trường học của bạn</p>
+            </div>
+            
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Kế Hoạch Bữa Ăn</h3>
+                    <p>Mẫu lập kế hoạch bữa ăn hàng tuần cho gia đình</p>
+                    <a href="#" class="btn-download">
+                        <i class="fas fa-download"></i> Tải PDF
+                    </a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Tính Toán Chi Phí</h3>
+                    <p>Công cụ tính chi phí lãng phí thực phẩm của bạn</p>
+                    <a href="#" class="btn-download">
+                        <i class="fas fa-external-link-alt"></i> Sử Dụng Ngay
+                    </a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3>Biểu Đồ Theo Dõi</h3>
+                    <p>Biểu mẫu theo dõi lãng phí thực phẩm hàng ngày</p>
+                    <a href="#" class="btn-download">
+                        <i class="fas fa-download"></i> Tải Excel
+                    </a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <h3>Tài Liệu Giảng Dạy</h3>
+                    <p>Slide, infographic cho giáo viên và phụ huynh</p>
+                    <a href="#" class="btn-download">
+                        <i class="fas fa-download"></i> Tải Trọn Bộ
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CALL TO ACTION ========== -->
+    <section id="actions" class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Hành Động Ngay Hôm Nay!</h2>
+                <p class="cta-text">Bắt đầu từ những việc nhỏ nhất: Lập danh sách mua sắm, chia sẻ với con em, đề xuất ý tưởng tại trường học.</p>
+                
+                <div class="cta-form">
+                    <div class="form-group">
+                        <input type="email" placeholder="Email của bạn" class="form-input">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Nhận Hướng Dẫn
+                        </button>
+                    </div>
+                    <p class="form-note">Chúng tôi sẽ gửi bạn bộ tài liệu hướng dẫn đầy đủ</p>
+                </div>
+                
+                <div class="cta-badges">
+                    <div class="badge">
+                        <i class="fas fa-user-friends"></i>
+                        <span>Đã có 5,432+ gia đình tham gia</span>
+                    </div>
+                    <div class="badge">
+                        <i class="fas fa-school"></i>
+                        <span>127+ trường học áp dụng</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-recycle"></i>
+                        <span>FOOD<span>SAVIOR</span></span>
+                    </div>
+                    <p class="footer-description">
+                        Chung tay giảm lãng phí thực phẩm từ gia đình đến trường học, 
+                        vì một tương lai bền vững cho môi trường và kinh tế.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Liên Kết Nhanh</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Trang Chủ</a></li>
+                        <li><a href="#problem"><i class="fas fa-chevron-right"></i> Thực Trạng</a></li>
+                        <li><a href="#solutions"><i class="fas fa-chevron-right"></i> Giải Pháp</a></li>
+                        <li><a href="#resources"><i class="fas fa-chevron-right"></i> Tài Nguyên</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Liên Hệ & Hỗ Trợ</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> contact@foodsavior.vn</p>
+                        <p><i class="fas fa-phone"></i> 1900 1234 (Miễn phí)</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Hà Nội, Việt Nam</p>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Đăng Ký Nhận Tin</h3>
+                    <p>Nhận thông tin mới nhất về chiến dịch chống lãng phí thực phẩm</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Email của bạn">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">
+                    © 2023 Food Savior. Tất cả vì một tương lai không lãng phí thực phẩm.
+                </p>
+                <div class="footer-extra">
+                    <a href="#">Chính sách bảo mật</a>
+                    <a href="#">Điều khoản sử dụng</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== SCRIPTS ========== -->
+    <script src="script.js"></script>
+</body>
+</html>
